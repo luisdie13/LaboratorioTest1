@@ -1,0 +1,17 @@
+# Dependencias
+node_modules/
+
+# Archivos de prueba
+coverage/
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+
+# Archivos temporales
+.env
+.env.local

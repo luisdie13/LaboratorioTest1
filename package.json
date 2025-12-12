@@ -1,0 +1,15 @@
+{
+  "name": "laboratorio1-validacion-usuario",
+  "version": "1.0.0",
+  "description": "Laboratorio de validación de datos de usuario con Jest",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "keywords": ["jest", "testing", "bdd"],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "jest": "^29.7.0"
+  }
+}
